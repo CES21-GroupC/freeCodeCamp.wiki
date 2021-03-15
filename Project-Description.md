@@ -1,16 +1,14 @@
+The chosen project was FreeCodeCamp. FreeCodeCamp is a free and open-source web application where anybody can start learning to code. The programming language used is mainly javascript. There are more than 6000 tutorials about many topics varying from machine learning with python to web development with react. The tutorials also cover all levels of programming, from beginner to advanced. 
+
 ## How alive is the project?
-243 issues
-18 pull requests
+This project is still very alive, with 243 open issues and almost every single day a new issue and commit. There are 18 pull requests and more than 25 thousand forks. There are also 4218 contributors. 
 
-## How important is it?
-Open-source permit a evolução do software
-
-## What is it good for? 
-Aprender novas linguagens...
-
+## How important is it and what is it good for?
+This project is somehow important because it allows anybody to learn how to code. Since 2014, there were more than 40 thousand freeCodeCamp.org graduates, that have got a job ate technologies companies like Apple, Google and Microsoft  It also allows running the developed code in the browser, even in mobile browsers. The project is also open source meaning that anyone can make changes and improvements to the application. 
+ 
 ## What are the technologies involved (programming languages, libraries, desktop vs web-based, etc.)?
-JavaScript
-CSS
-Web-based
-
+FreeCodeCamp is coded using JavaScript and CSS. It is a web-based application.
+ 
 ## Is the project in a development phase or maintenance/evolution phase?
+We consider that this project is currently in the maintenance/evolution phase, as a deployed version of the application is already available at https://www.freecodecamp.org/. At this point, only bugs are being solved and new features are being developed.
+
