@@ -1,7 +1,7 @@
 The chosen project was FreeCodeCamp. FreeCodeCamp is a free and open-source web application where anybody can start learning to code. The programming language used is mainly javascript. There are more than 6000 tutorials about many topics varying from machine learning with python to web development with react. The tutorials also cover all levels of programming, from beginner to advanced. 
 
 ## How alive is the project?
-This project is still very alive, with 243 open issues and almost every single day a new issue and commit. There are 18 pull requests and more than 25 thousand forks. There are also 4218 contributors. 
+This project is still very alive, with 243 open issues and almost every single day a new issue and commit. It is possible to verify in the image below that the number of commits has been more or less stable in time. There are 18 pull requests and more than 25 thousand forks. There are also 4218 contributors. 
 ![Capturar](https://user-images.githubusercontent.com/52453479/111174024-011e7680-859f-11eb-8678-a740df856154.PNG)
 
 ## How important is it and what is it good for?
