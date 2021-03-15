@@ -5,7 +5,7 @@ This project is still very alive, with 243 open issues and almost every single d
 ![Capturar](https://user-images.githubusercontent.com/52453479/111174024-011e7680-859f-11eb-8678-a740df856154.PNG)
 
 ## How important is it and what is it good for?
-This project is somehow important because it allows anybody to learn how to code. Since 2014, there were more than 40 thousand freeCodeCamp.org graduates, that have got a job ate technologies companies like Apple, Google and Microsoft  It also allows running the developed code in the browser, even in mobile browsers. The project is also open source meaning that anyone can make changes and improvements to the application. 
+This project is somehow important because it allows anybody to learn how to code. Since 2014, there were more than 40 thousand freeCodeCamp.org graduates, that have got a job ate technologies companies like Apple, Google, and Microsoft. FreeCodeCamp improves learning by giving new tools to learners. It also allows running the developed code in the browser, even in mobile browsers. The project is also open source meaning that anyone can make changes and improvements to the application. 
  
 ## What are the technologies involved (programming languages, libraries, desktop vs web-based, etc.)?
 FreeCodeCamp was coded using JavaScript and CSS. It is a web-based application.
